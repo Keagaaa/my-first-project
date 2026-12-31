@@ -1,1 +1,4 @@
+# NEXUS Automate Blacklist (managed by NexusAdmin)
+# Format: <hwid> # note   OR   KEY:<16-hex-fingerprint> # note
 eae6237dd70
+KEY:a3a7bf645c4749cd # 1
