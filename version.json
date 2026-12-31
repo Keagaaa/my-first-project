@@ -1,0 +1,5 @@
+{
+  "version": "2.5.3",
+  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.5.3/NexusAutomate_2.5.3.exe",
+  "notes": "• Moved relative window coordinates (ΔX/ΔY) into a new Experimental settings tab (OFF by default, with a warning notice).\n• Improved license verification and revocation handling.\n• General stability improvements and minor UI polish.\nVersion 2.5.3 • 2026-12-31 • 30.7 MB"
+}
