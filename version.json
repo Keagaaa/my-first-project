@@ -1,5 +1,5 @@
 {
-  "version": "2.5.3",
-  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.5.3/NexusAutomate_2.5.3.exe",
-  "notes": "• Moved relative window coordinates (ΔX/ΔY) into a new Experimental settings tab (OFF by default, with a warning notice).\n• Improved license verification and revocation handling.\n• General stability improvements and minor UI polish.\nVersion 2.5.3 • 2026-12-31 • 30.7 MB"
+  "version": "2.5.4",
+  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.5.4/NexusAutomate_2.5.4.exe",
+  "notes": "• Added automatic self-update on startup with a smooth spinning loader and live download progress (EN / RU / DE).\n• In-app Update dialog now downloads, installs, and restarts directly back into the main dashboard.\n• Support contacts (Discord & Telegram) now sync dynamically from the cloud without requiring an app rebuild.\n• Localized access restriction messages across English, Russian, and German.\n• Updated and expanded translations (EN / RU / DE)\n• Improved in-app update checking\n• Polished main dashboard interface and controls\n• Improved startup launcher experience and checks\n• Refined in-app Settings, Support, and Account dialogs\n• Improved UI widgets, animations, and tooltips"
 }
