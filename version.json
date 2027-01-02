@@ -1,5 +1,5 @@
 {
-  "version": "2.6.1",
-  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.6.1/NexusAutomate_2.6.1.exe",
-  "notes": "• Significantly accelerated section switching and opening Settings while keeping instant zero-flicker rendering.\n• Moved Smart Timer to Experimental settings (OFF by default).\n• Restored the custom NEXUS application icon on the executable.\nVersion 2.6.1 • 2027-01-03 • 30.8 MB"
+  "version": "2.6.3",
+  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.6.3/NexusAutomate_2.6.3.exe",
+  "notes": "• Fixed taskbar icon showing the default feather icon instead of the NEXUS icon.\n• Fixed the main window sometimes opening behind other windows after clicking Launch.\n• Eliminated brief section overlap artifacts when switching tabs.\n• Language switch animation now stays fully closed until all UI updates finish underneath.\nVersion 2.6.3 • 2027-01-03 • 30.8 MB"
 }
