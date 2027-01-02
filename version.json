@@ -1,5 +1,5 @@
 {
-  "version": "2.5.7",
-  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.5.7/NexusAutomate_2.5.7.exe",
-  "notes": "• Moved the frosted-blur and drifting-dust transition onto a dedicated 60 FPS native Win32 thread with a fixed 1.5s timeline so page loads never freeze or stall the animation.\n• Further hardened auto-update and restart environment cleanup to prevent PyInstaller onefile parent-process errors.\n• Improved in-app update checking\n• Improved Windows window focus and click accuracy\n• Polished main dashboard interface and controls\n• Improved UI widgets, animations, and tooltips\nVersion 2.5.7 • 2027-01-02 • 30.8 MB"
+  "version": "2.6.1",
+  "download_url": "https://github.com/Keagaaa/my-first-project/releases/download/v2.6.1/NexusAutomate_2.6.1.exe",
+  "notes": "• Significantly accelerated section switching and opening Settings while keeping instant zero-flicker rendering.\n• Moved Smart Timer to Experimental settings (OFF by default).\n• Restored the custom NEXUS application icon on the executable.\nVersion 2.6.1 • 2027-01-03 • 30.8 MB"
 }
